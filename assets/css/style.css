@@ -1,0 +1,28 @@
+/* ------------------------------------
+    VARIABLES GLOBALES
+-------------------------------------- */
+:root {
+    /* ------ TIPOGRAFIA ------ */
+    --font-heading: "Cairo Play", sans-serif;
+    --font-ui: "Ubuntu Mono", monospace;
+    --font-body: "Inter Normal", sans-serif;
+
+    /* ------ PALETA DE COLORES ------ */
+      /* Base */
+    --color-background: #F3F0E8;
+    --color-text: #171712;
+
+    /* Acentos */
+    --color-lime: #D6FF38;
+    --color-green: #70C58A;
+    --color-coral: #F16B5B;
+    --color-violet: #6754E8;
+
+    /* ------ BORDES ------ */
+    --border-brutal-width: 2px;
+    --border-brutal-color: var(--color-text);
+
+    /* ------ SOMBRAS ------ */
+    --shadow-brutal: 5px 5px 0 var(--color-text);
+}
+
