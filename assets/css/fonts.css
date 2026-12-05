@@ -1,7 +1,7 @@
 @font-face {
   font-family: "Ubuntu Mono";
-  src: url("../fonts/ubuntu.woff2") format(woff2),
-    url("../fonts/ubuntu.woff2") format(woff);
+  src: url("../fonts/ubuntu.woff2") format("woff2"),
+    url("../fonts/ubuntu.woff2") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -9,20 +9,17 @@
 
 @font-face {
   font-family: "Cairo Play";
-  src: url("../fonts/cairo_play.woff2") format(woff2),
-    url("../fonts/cairo_play.woff2") format(woff);
-  font-optical-sizing: auto;
+  src: url("../fonts/cairo_play2.woff2") format("woff2"),
+    url("../fonts/cairo_play2.woff2") format("woff");
   font-weight: 400;
   font-style: normal;
-  font-variation-settings:
-    "slnt" 0;
   font-display: swap;
 }
 
 @font-face {
     font-family: "Inter Normal";
-    src: url("../fonts/inter.woff2") format(woff2),
-      url("../fonts/inter.woff2");
+    src: url("../fonts/inter.woff2") format("woff2"),
+      url("../fonts/inter.woff2") format("woff");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
