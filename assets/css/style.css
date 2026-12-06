@@ -154,7 +154,7 @@ a {
     font-weight: 700;
     text-transform: uppercase;
     white-space: nowrap;
-    transition: transform 0.15s ease;
+    transition: transform 0.15s ease, box-shadow 0.8s ease;
 }
 
 .navbar__items li svg {
@@ -166,3 +166,78 @@ a {
 .navbar__items li a:focus-visible {
     outline: 2px solid var(--color-violet);
 }   
+
+/* ----- Botones ----- */
+.btn {
+    display: inline-flex;
+    align-items: center;    
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border: 2px solid var(--color-text);
+    font-family: monospace, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-brutal);
+    color: var(--color-text);
+    transition: transform 0.15s ease, box-shadow 0.8s ease;
+}
+
+.btn--coral {
+    transform: rotate(5deg);
+    background-color: var(--color-coral);
+    white-space: nowrap; /*evita que el texto se divida en varias líneas*/
+    overflow: hidden;
+    text-overflow: ellipsis; /*reemplaza la parte oculta por …*/
+}
+
+.btn--lima {
+    background-color: var(--color-lime);
+    align-self:center;
+}
+
+.btn:active,
+.navbar__items li a:active {
+    transform: translate(5px, 5px);
+    box-shadow: 0 0 0 var(--color-text);
+}
+
+.btn--coral:active {
+    transform: translate(5px, 5px) rotate(5deg);
+}
+
+/* ------------------------------------
+    MEDIA QUERIES
+-------------------------------------- */
+@media (hover: hover) {
+    .btn--lima:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 7px 7px 0 var(--color-text);
+    }
+
+    .btn--coral:hover {
+        transform: translate(-2px, -2px) rotate(5deg);
+        box-shadow: 7px 7px 0 var(--color-text);
+    }
+
+    .navbar__items li a:hover {
+        transform: translate(-2px, -3px);
+        box-shadow: 7px 8px 0 var(--color-text);
+        background-color: var(--color-green);
+    }
+
+    .btn--lima:active,
+    .navbar__items li a:active {
+        transform: translate(5px, 5px);
+        box-shadow: 0 0 0 var(--color-text);
+    }
+
+    .btn--coral:active {
+        transform: translate(5px, 5px) rotate(5deg);
+        box-shadow: 0 0 0 var(--color-text);
+    }
+}
