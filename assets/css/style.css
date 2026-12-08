@@ -271,8 +271,37 @@ main > section {
 }
 
 /* ------------------------------------
-    SECTION LAYOUT
+    SECTION INTRO
 -------------------------------------- */
+.intro {
+  --section-accent: var(--color-green);
+}
+
+.intro .section-header__title span:nth-child(2) {
+  color: var(--color-violet);
+}
+
+.intro .section-header__title span:nth-child(4) {
+  color: var(--color-coral);
+}
+
+.intro__quote {
+  max-width: 80%;
+  margin: 4rem auto 0;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  background: var(--color-lime);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  font-family: var(--font-body);
+  font-size: clamp(1.8rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+}
+
+.intro__quote em {
+  color: var(--color-violet);
+}
 
 
 
