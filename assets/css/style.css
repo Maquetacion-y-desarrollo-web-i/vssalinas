@@ -274,36 +274,96 @@ main > section {
     SECTION INTRO
 -------------------------------------- */
 .intro {
-  --section-accent: var(--color-green);
+    --section-accent: var(--color-green);
 }
 
 .intro .section-header__title span:nth-child(2) {
-  color: var(--color-violet);
+    color: var(--color-violet);
 }
 
 .intro .section-header__title span:nth-child(4) {
-  color: var(--color-coral);
+    color: var(--color-coral);
 }
 
 .intro__quote {
-  max-width: 80%;
-  margin: 4rem auto 0;
-  padding: clamp(1.5rem, 5vw, 3.5rem);
-  background: var(--color-lime);
-  border: var(--border);
-  box-shadow: var(--shadow);
-  font-family: var(--font-body);
-  font-size: clamp(1.8rem, 5vw, 4rem);
-  font-weight: 900;
-  line-height: 1;
-  text-align: center;
+    max-width: 80%;
+    margin: 4rem auto 0;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+    background: var(--color-lime);
+    border: var(--border);
+    box-shadow: var(--shadow);
+    font-family: var(--font-body);
+    font-size: clamp(1.8rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1;
+    text-align: center;
 }
 
 .intro__quote em {
-  color: var(--color-violet);
+    color: var(--color-violet);
+}
+
+/* ------------------------------------
+    SECTION PROJECTS
+-------------------------------------- */
+.projects {
+    --section-accent: var(--color-coral);
+}
+
+.projects .section-header__eyebrow {
+    color: var(--color-coral);
+}
+
+/* ------------------------------------
+    SECTION ABOUT
+-------------------------------------- */
+.about {
+    --section-accent: var(--color-violet);
+}
+
+.about .section-header__title {
+    max-width: 12ch;
+}
+
+/* ------------------------------------
+    SECTION FAQ
+-------------------------------------- */
+.faq {
+    --section-accent: var(--color-green);
+}
+
+.faq .section-header__eyebrow {
+    color: var(--color-green);
+}
+
+.faq__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.25rem;
+    border-top: var(--border);
+    min-height: 7.5rem;
+}
+
+.faq__question {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq__answer {
+    max-width: 70ch;
+    padding-top: 1rem;
+    line-height: 1.7;
 }
 
 
+/* ------------------------------------
+    SECTION CONTACT
+-------------------------------------- */
 
 
 /* ----- Footer ----- */
