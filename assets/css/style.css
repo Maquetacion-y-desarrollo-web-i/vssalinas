@@ -81,15 +81,11 @@ h2 {
 }
 
 p {
-  text-wrap: pretty;
+  text-wrap: wrap;
 }
 
 .section-header__eyebrow,
-.section-header__meta,
-.project-card__category,
-.project-card__number,
-.tag,
-.footer__label {
+.section-header__meta {
   font-family: var(--font-ui);
   font-size: 0.78rem;
   font-weight: 700;
@@ -217,8 +213,6 @@ p {
 /* Texto */
 .hero__subtitle {
   max-width: 65ch;
-  font-size: clamp(1rem, 1.5vw, 1.2rem);
-  line-height: 1.65;
 }
 
 /* ------------------------------------
@@ -421,6 +415,119 @@ main > section {
     transform: translate(5px, 5px) rotate(5deg);
 }
 
+/* ----- Arte cinético ----- */
+.hero__art {
+    position: relative;
+    align-self: center;
+    margin-bottom: 1rem;
+}
+
+/* TAMAÑO */
+.kinetic-art {
+    width: clamp(10rem, 70vw, 16rem);
+    background: var(--color-text);
+    transform: rotate(5deg);
+    transition: transform 0.3s ease;
+}
+
+.kinetic-star {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0.8rem;
+    animation: star-turn 45s linear infinite;
+    transition: filter 0.4s ease;
+}
+
+@keyframes star-turn {
+    to { transform: rotate(360deg); }
+}
+
+.art-cross {
+    position: absolute;
+    z-index: 1;
+    font-family: var(--font-ui, monospace);
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--color-background, #F3F0E8);
+}
+
+.art-cross--top { 
+    top: 0.4rem;  
+    left: 0.9rem; 
+}
+
+.art-cross--bottom { 
+    bottom: 3rem; 
+    left: 0.9rem; 
+}
+
+.art-caption {
+    position: absolute;
+    left: 0.9rem;
+    right: 0.9rem;
+    bottom: 1.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.5rem;
+    justify-content: space-between;
+    font-family: var(--font-ui);
+    font-size: 0.62rem;
+    color: var(--color-lime);
+}
+
+/* Botón */
+.art-control {
+    position: absolute;
+    left: 1.2rem;
+    bottom: -1.4rem;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0 1.1rem;
+    background: var(--color-background);
+    color: var(--color-text);
+    border: var(--border);
+    box-shadow: var(--shadow);
+    font-family: var(--font-ui);
+    font-size: 0.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transform: rotate(-5deg);
+    transition: box-shadow 0.15s ease, translate 0.15s ease;
+}
+
+.floating-tag {
+    position: absolute;
+    right: -1.1rem;
+    top: 0.2rem;
+    padding: 0.35rem 0.7rem;
+    background: var(--color-violet);
+    color: var(--color-background);
+    border: var(--border);
+    box-shadow: var(--shadow);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 800;
+    line-height: 0.95;
+    text-transform: uppercase;
+    transform: rotate(-9deg);
+}
+
+.floating-tag span { 
+    display: block; 
+}
+
+/* Cambio de estado */
+.kinetic-art.is-active {
+    transform: rotate(-5deg);
+}
+.kinetic-art.is-active .kinetic-star {
+    filter: hue-rotate(100deg);
+    animation-duration: 3s;
+}
+
 /* ------------------------------------
     MEDIA QUERIES
 -------------------------------------- */
@@ -451,4 +558,12 @@ main > section {
         transform: translate(5px, 5px) rotate(5deg);
         box-shadow: 0 0 0 var(--color-text);
     }
+}
+
+@media (min-width: 64em) {
+    .kinetic-art { width: 20rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kinetic-star { animation: none; }
 }
